@@ -1343,3 +1343,25 @@
   body.dark-mode #cs-navigation .cs-logo { filter: grayscale(1) brightness(1000%) !important; }
   .cs-button-solid { white-space: nowrap !important; min-height: 3rem !important; line-height: 1.1 !important; font-size: .78rem !important; padding: .65rem .75rem !important; }
 }
+
+
+/* Global mobile gutter guard: applies to every page section */
+@media only screen and (max-width: 63.9375rem) {
+  #main { overflow-x: hidden; }
+  #main > section,
+  #main > .cs-content-section,
+  #main > div {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  #main .cs-container,
+  #main .cs-content,
+  #main .cs-right,
+  #main .cs-left {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  #main ul { padding-left: 1.25rem; }
+  #main .cs-card-group { padding-left: 0; padding-right: 0; }
+  #main .cs-button-solid { max-width: 100%; }
+}
