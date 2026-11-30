@@ -6,5 +6,5 @@ rebuild: true
 ---
 {% extends "layouts/base.html" %}
 {% block body %}
-<div class="lakes"><div class="wrap"><section class="inner"><p class="kicker">Start here</p><h1>Request a free 15-minute consultation</h1><p>Ask John about his approach, availability, and practical details. If you’d prefer a callback, email your name, callback number, and a time you’re generally available. Save personal or clinical details for a conversation with John.</p><div class="actions"><a class="button outline" href="tel:+18779403047">Call (877) 940-3047</a><a class="button" href="mailto:info@murrietatherapy.com?subject=Consultation%20request">Request a callback by email</a></div></section></div></div>
+<div class="lakes"><div class="wrap"><section class="inner"><p class="kicker">Start here</p><h1>Request a free 15-minute consultation</h1><p>Ask John about his approach, availability, and practical details. If you’d prefer a callback, email your name, callback number, and a time you’re generally available. Save personal or clinical details for a conversation with John.</p><div class="actions"><a class="button outline" href="tel:{{ client.phoneForTel }}">Call {{ client.phoneFormatted }}</a><a class="button" href="mailto:info@murrietatherapy.com?subject=Consultation%20request">Request a callback by email</a></div></section></div></div>
 {% endblock %}
