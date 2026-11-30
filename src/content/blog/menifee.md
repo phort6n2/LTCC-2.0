@@ -1,4 +1,5 @@
 ---
+relatedService: /couples-therapy-murrieta/
 title: Menifee - California's Fastest Growing City and the Need for Social Services
 description: Discover how Lakes Therapy and Counseling Center provides essential relationship support services in Menifee, California's fastest-growing city, with flexible scheduling for busy commuters.
 author: John Bacon Gilbert
@@ -31,4 +32,4 @@ At Lakes Therapy and Counseling, we offer weekly sessions priced at $200, a comp
 
 As Menifee continues to grow, the need for comprehensive support services becomes increasingly evident. At Lakes Therapy and Counseling Center, we are dedicated to providing the resources necessary for couples to navigate their challenges effectively.
 
-We challenge you to invest in your relationship. Whether you've been together for years or are newly committed, take the first step towards a stronger partnership. [Contact us today to schedule your session](https://murrietatherapy.com/schedule), and let's work together to create the relationship you deserve.
+We challenge you to invest in your relationship. Whether you've been together for years or are newly committed, take the first step towards a stronger partnership. [Contact us today to schedule your session](/schedule/), and let's work together to create the relationship you deserve.

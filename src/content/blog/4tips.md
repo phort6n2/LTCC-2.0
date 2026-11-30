@@ -1,4 +1,5 @@
 ---
+relatedService: /individual-therapy-murrieta/
 title: Discover Your Full Potential - 4 Tips to Overcome Self-Sabotage
 description: Self-sabotage refers to all the patterns of behavior, beliefs, and thoughts that prevent you from achieving your goals, evolving, and reaching your full potential. While everyone sometimes feels insecure or inadequate, when these feelings and beliefs are persistent or deeply ingrained, they may significantly impact your well-being and work against your best interests.
 author: John Bacon Gilbert
@@ -77,4 +78,4 @@ To successfully develop a growth mindset and overcome self-sabotaging behaviors,
 
 ## Empowering Yourself to Make Positive Changes
 
-We know that the journey toward personal growth and self-transformation can be challenging. But it is entirely achievable with the right support. Are you seeking assistance in overcoming self-sabotage and building a strong foundation for a more productive and fulfilling life?  If so, [request your free 15 minute consultation today](https://murrietatherapy.com/schedule) with [Lakes Therapy and Counseling Center](https://murrietatherapy.com).
+We know that the journey toward personal growth and self-transformation can be challenging. But it is entirely achievable with the right support. Are you seeking assistance in overcoming self-sabotage and building a strong foundation for a more productive and fulfilling life?  If so, [request your free 15 minute consultation today](/schedule/) with [Lakes Therapy and Counseling Center](https://murrietatherapy.com).
