@@ -1365,3 +1365,10 @@
   #main .cs-card-group { padding-left: 0; padding-right: 0; }
   #main .cs-button-solid { max-width: 100%; }
 }
+
+
+/* Keep mobile navigation in flow so scrolled content is never covered */
+@media only screen and (max-width: 63.9375rem) {
+  body { padding-top: 0 !important; }
+  #cs-navigation { position: sticky !important; top: 0 !important; }
+}
