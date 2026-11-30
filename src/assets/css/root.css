@@ -1301,3 +1301,80 @@
 .cs-button-2:hover {
   background-color: #000;
 }
+
+
+/* Mobile layout polish */
+@media only screen and (max-width: 63.9375rem) {
+  #cs-navigation { padding: .5rem 1rem; }
+  #cs-navigation .cs-container { min-height: 3.75rem; }
+  #cs-navigation .cs-logo { width: 9.25rem; height: 3rem; max-width: none; }
+  #cs-navigation .cs-logo img { max-height: 3rem; }
+  #cs-navigation .cs-toggle { width: 2.75rem; height: 2.75rem; }
+  #dark-mode-toggle { top: .5rem; right: 4rem; width: 2.75rem; height: 2.75rem; }
+}
+@media only screen and (max-width: 30rem) {
+  #cs-navigation .cs-logo { width: 8.25rem; }
+  #cs-navigation .cs-ul { padding-left: 2rem; }
+}
+
+
+@media only screen and (max-width: 63.9375rem) {
+  .cs-button-solid { white-space: nowrap; font-size: .875rem; line-height: 1.2; min-height: 3.25rem; padding: .75rem 1rem; }
+  #RTsbs-1447, #RTsbsr-1447, #RTsbst-1447 { margin-top: 0; padding-top: 4.5rem; }
+  #RTsbs-1447 .cs-content, #RTsbsr-1447 .cs-content, #RTsbst-1447 .cs-content { padding-inline: .25rem; }
+}
+
+
+/* Final mobile header correction */
+@media only screen and (max-width: 63.9375rem) {
+  html, body { overflow-x: hidden; }
+  body { padding-top: 4.5rem !important; }
+  #cs-navigation {
+    height: 4.5rem !important;
+    min-height: 4.5rem !important;
+    padding: .5rem 1rem !important;
+    overflow: visible !important;
+  }
+  #cs-navigation .cs-container { height: 3.5rem !important; min-height: 3.5rem !important; }
+  #cs-navigation .cs-logo { width: 8.5rem !important; height: 3rem !important; max-height: 3rem !important; }
+  #cs-navigation .cs-logo img { width: 100% !important; height: 3rem !important; max-height: 3rem !important; object-fit: contain !important; }
+  #cs-navigation .cs-toggle { width: 2.75rem !important; height: 2.75rem !important; }
+  #dark-mode-toggle { top: .5rem !important; right: 4rem !important; width: 2.75rem !important; height: 2.75rem !important; }
+  body.dark-mode #cs-navigation .cs-logo { filter: grayscale(1) brightness(1000%) !important; }
+  .cs-button-solid { white-space: nowrap !important; min-height: 3rem !important; line-height: 1.1 !important; font-size: .78rem !important; padding: .65rem .75rem !important; }
+}
+
+
+/* Global mobile gutter guard: applies to every page section */
+@media only screen and (max-width: 63.9375rem) {
+  #main { overflow-x: hidden; }
+  #main > section,
+  #main > .cs-content-section,
+  #main > div {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  #main .cs-container,
+  #main .cs-content,
+  #main .cs-right,
+  #main .cs-left {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  #main ul { padding-left: 1.25rem; }
+  #main .cs-card-group { padding-left: 0; padding-right: 0; }
+  #main .cs-button-solid { max-width: 100%; }
+}
+
+
+/* Keep mobile navigation in flow so scrolled content is never covered */
+@media only screen and (max-width: 63.9375rem) {
+  body { padding-top: 0 !important; }
+  #cs-navigation { position: sticky !important; top: 0 !important; }
+}
+
+
+@media only screen and (max-width: 63.9375rem) {
+  body { padding-top: 0 !important; }
+  #cs-navigation { position: sticky !important; top: 0 !important; }
+}

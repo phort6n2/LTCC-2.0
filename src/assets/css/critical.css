@@ -303,3 +303,48 @@
     z-index: -1;
   }
 }
+
+
+/* Content-patch responsive polish */
+@media only screen and (max-width: 63.999rem) {
+  #hero-670 .cs-content {
+    padding-top: clamp(5.5rem, 18vw, 8rem);
+    padding-bottom: 1.5rem;
+  }
+  #hero-670 .cs-background img { margin-top: 0; }
+  #hero-670 .cs-button-solid,
+  #hero-670 .cs-link {
+    width: 100%;
+    max-width: 22rem;
+    box-sizing: border-box;
+  }
+  #hero-670 .cs-link {
+    display: inline-block;
+    margin-top: .875rem;
+    text-align: center;
+    font-weight: 700;
+  }
+}
+@media only screen and (min-width: 64rem) {
+  #hero-670 .cs-link {
+    display: inline-block;
+    margin-top: .875rem;
+    font-weight: 700;
+  }
+}
+
+
+/* Mobile CTA and section spacing polish */
+@media only screen and (max-width: 63.9375rem) {
+  #hero-670 .cs-button-solid,
+  #services-877 .cs-button-solid,
+  #sbs-r .cs-button-solid,
+  #why-choose-682 .cs-button-solid {
+    white-space: nowrap;
+    font-size: .875rem;
+    line-height: 1.2;
+    min-height: 3.25rem;
+    padding: .75rem 1rem;
+  }
+  #hero-670 .cs-content { padding-top: 5.5rem; padding-bottom: 1.5rem; }
+}
