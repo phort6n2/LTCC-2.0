@@ -1,348 +1,38 @@
-<!-- A fully fleshed-out <head>, dynamically changing based on client.json and the page front matter -->
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <!-- Standard meta tags -->
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="{{ description }}">
-        <meta name="keywords" content="Murrieta Couples Therapy">
-        <link rel="canonical" href="{{ client.domain }}{{ page.url }}">
-
-        <!--Social Media Display-->
-        <meta property="og:title" content="{{ title }}" />
-        <meta property="og:description" content="{{ description }}" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="{{ client.domain }}{{ page.url }}" />
-        <meta property="og:image" content="https://murrieta-therapy.b-cdn.net/Square-Logo.png" />
-        <meta property="og:image:secure_url" content="https://murrieta-therapy.b-cdn.net/Square-Logo.png" />
-
-        <!--Favicons-->
-        <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
-        <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png?v1">
-        <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
-        <link rel="manifest" href="/assets/favicons/site.webmanifest">
-        <meta name="msapplication-TileColor" content="#da532c">
-        <meta name="theme-color" content="#ffffff">
-
-        <!-- Preloads -->
-        <link rel="preload" as="image" href="https://murrieta-therapy.b-cdn.net/LTCS-Logo.png">
-        <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/roboto-v29-latin-regular.woff2" crossorigin>
-        <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/roboto-v29-latin-700.woff2" crossorigin>
-
-        <!-- Preload an image - tag not rendered if preloadImg is blank to stop console errors -->
-        {% if preloadImg != '' %}
-            <link rel="preload" as="image" href="{{ preloadImg }}" />
-        {% endif %}
-
-        <!-- Sitewide Stylesheets and Scripts -->
-        <link rel="stylesheet" href="/assets/css/root.css">
-        <link rel="stylesheet" href="/assets/css/dark.css">
-        <script defer src="/assets/js/dark.js"></script>
-        <script defer src="/assets/js/nav.js"></script>
-
-        {% block head %}{% endblock %}
-
-        <!--For home page, use service keywords for the title, including location for SEO.
-        Other pages should just include the page name.
-        
-        EXAMPLE:
-        Home page - House Painting Contractors | Painters and Co. | TestCity, WA
-        About Page - About us | Painters and Co.
-        -->
-
-        <!-- Google tag (gtag.js) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-47SC5QRPEQ"></script>
-        <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-47SC5QRPEQ');
-        </script>
-        <meta name="google-site-verification" content="MxoJ9qRmgd4TsxhsVdVwdaNpFBr2D8oyhuG4UfXSPJc" />
-
-<script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Lakes Therapy and Counseling Center",
-    "image": "https://murrietatherapy.com/wp-content/uploads/2021/05/cropped-logo.png",
-    "@id": "https://murrietatherapy.com/",
-    "url": "https://murrietatherapy.com/",
-    "telephone": "(951) 417-5443",
-    "email": "info@coupleconnectionsd.com",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "41856 Ivy St STE 205",
-      "addressLocality": "Murrieta",
-      "addressRegion": "CA",
-      "postalCode": "92562",
-      "addressCountry": "US"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "33.556761",
-      "longitude": "-117.213035"
-    },
-    "hasMap": "https://www.google.com/maps/place/41856+Ivy+St+STE+205,+Murrieta,+CA+92562",
-    "openingHours": [
-      "Mo-Sa 09:00-18:00"
-    ],
-    "priceRange": "$$",
-    "sameAs": [
-      "https://www.facebook.com/lakestherapycounselingcenter/",
-      "https://twitter.com/TherapyLakes",
-      "https://www.instagram.com/lakestherapycenter/",
-      "https://www.linkedin.com/in/lakestherapyandcounselingcenter/",
-      "https://www.tiktok.com/@lakestherapycounseling",
-      "https://www.pinterest.com/lakestherapycounseling/",
-      "https://www.youtube.com/@LakesTherapyandCounselingCente",
-      "https://www.tumblr.com/lakestherapyandcounselingcenter",
-      "https://about.me/lakestherapyandcounselingcenter",
-      "https://issuu.com/lakestherapyandcounselingcenter",
-      "https://gravatar.com/lakestherapyandcounselingcenter",
-      "https://www.ted.com/profiles/46040615",
-      "https://www.quora.com/profile/Lakes-Therapy-and-Counseling-Center",
-      "https://medium.com/@lakestherapycenter",
-      "https://soundcloud.com/lakestherapycenter",
-      "https://www.goodreads.com/user/show/174718986-lakes-therapy-and-counseling-center",
-      "https://speakerdeck.com/lakestherapycenter",
-      "https://knowyourmeme.com/users/lakes-therapy",
-      "https://dribbble.com/lakestherapycenter",
-      "https://coub.com/lakestherapycenter",
-      "https://www.magcloud.com/user/lakestherapycenter",
-      "https://github.com/lakestherapycenter",
-      "https://slides.com/lakestherapycenter",
-      "https://lakestherapy.livejournal.com/profile",
-      "https://www.producthunt.com/@lakestherapycenter",
-      "https://www.hometalk.com/member/97528693/lakestherapyandcounselingcenter"
-    ],
-    "founder": {
-      "@type": "Person",
-      "name": "John Bacon Gilbert",
-      "jobTitle": "Founder",
-      "url": "https://murrietatherapy.com/about/"
-    },
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+1-951-417-5443",
-      "contactType": "customer service",
-      "areaServed": "US",
-      "availableLanguage": "English",
-      "hoursAvailable": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday"
-        ],
-        "opens": "09:00",
-        "closes": "18:00"
-      }
-    },
-    "additionalType": "http://www.productontology.org/id/Therapy",
-    "description": "Lakes Therapy and Counseling Center specializes in couples therapy, individual therapy, and family therapy. We provide tailored therapeutic services to enhance your emotional health and relationship dynamics.",
-    "slogan": "Empowering Emotional Wellness",
-    "foundingDate": "2021",
-    "numberOfEmployees": "3",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5",
-      "reviewCount": "4"
-    },
-    "review": [
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Jessica Silva"
-        },
-        "datePublished": "2024-06-15",
-        "reviewBody": "This was our first couples therapy and it was nerve-wracking, but John is such a down to earth person that it felt natural to open up in discussion. With his help we were able to reflect and understand each other more in an entirely new level. I wholeheartedly recommend him! Thank you John once again for simply being you and shining new perspective into our marriage."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Jimmy Recourt"
-        },
-        "datePublished": "2023-02-01",
-        "reviewBody": "John is great at addressing communication issues, resolving conflicts and helping clients rebuild trust. He shows up with integrity, always prioritizing the well-being of his clients above all else. His empathetic approach fosters open communication and trust."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Dana Sockolov"
-        },
-        "datePublished": "2023-02-01",
-        "reviewBody": "I can confidently say that John is an exceptional couples therapist. His depth of knowledge, empathy, and professionalism are truly admirable. John has a unique ability to create a supportive and non-judgmental environment where couples feel safe to explore their issues. I highly recommend his services to anyone seeking expert guidance in improving their relationship."
-      },
-      {
-        "@type": "Review",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Stacy Smith"
-        },
-        "datePublished": "2023-02-01",
-        "reviewBody": "John Gilbert is a gifted therapist who values creating safety for people to have authentic healing experiences. He's one of those people whose genuine presence easily shines through, and that's a very important quality to have in a therapist. Highly recommend!"
-      }
-    ],
-    "areaServed": {
-      "@type": "GeoCircle",
-      "geoMidpoint": {
-        "@type": "GeoCoordinates",
-        "latitude": "33.556761",
-        "longitude": "-117.213035"
-      },
-      "geoRadius": 16093.4,
-      "address": {
-        "@type": "PostalAddress",
-        "postalCode": [
-          "92562", "92564", "92590", "92595", "92589", "92593", "92563", "92584", "92530", "92531", "92591"
-        ]
-      }
-    },
-    "containsPlace": [
-      {
-        "@type": "Place",
-        "name": "Murrieta, CA",
-        "URL": [
-          "https://en.wikipedia.org/wiki/Murrieta,_California",
-          "https://www.google.com/maps/place/Murrieta,+CA"
-        ]
-      },
-      {
-        "@type": "Place",
-        "name": "Temecula, CA",
-        "URL": [
-          "https://en.wikipedia.org/wiki/Temecula,_California",
-          "https://www.google.com/maps/place/Temecula,+CA"
-        ]
-      },
-      {
-        "@type": "Place",
-        "name": "Wildomar, CA",
-        "URL": [
-          "https://en.wikipedia.org/wiki/Wildomar,_California",
-          "https://www.google.com/maps/place/Wildomar,+CA"
-        ]
-      },
-      {
-        "@type": "Place",
-        "name": "Menifee, CA",
-        "URL": [
-          "https://en.wikipedia.org/wiki/Menifee,_California",
-          "https://www.google.com/maps/place/Menifee,+CA"
-        ]
-      },
-      {
-        "@type": "Place",
-        "name": "Lake Elsinore, CA",
-        "URL": [
-          "https://en.wikipedia.org/wiki/Lake_Elsinore,_California",
-          "https://www.google.com/maps/place/Lake+Elsinore,+CA"
-        ]
-      },
-      {
-        "@type": "Place",
-        "name": "Hemet, CA",
-        "URL": [
-          "https://en.wikipedia.org/wiki/Hemet,_California",
-          "https://www.google.com/maps/place/Hemet,+CA"
-        ]
-      },
-      {
-        "@type": "Place",
-        "name": "Perris, CA",
-        "URL": [
-          "https://en.wikipedia.org/wiki/Perris,_California",
-          "https://www.google.com/maps/place/Perris,+CA"
-        ]
-      },
-      {
-        "@type": "Place",
-        "name": "San Jacinto, CA",
-        "URL": [
-          "https://en.wikipedia.org/wiki/San_Jacinto,_California",
-          "https://www.google.com/maps/place/San+Jacinto,+CA"
-        ]
-      },
-      {
-        "@type": "Place",
-        "name": "Winchester, CA",
-        "URL": [
-          "https://en.wikipedia.org/wiki/Winchester,_California",
-          "https://www.google.com/maps/place/Winchester,+CA"
-        ]
-      }
-    ],
-    "potentialAction": {
-      "@type": "ReserveAction",
-      "target": {
-        "@type": "EntryPoint",
-        "urlTemplate": "https://murrietatherapy.com/schedule/"
-      },
-      "result": {
-        "@type": "Reservation",
-        "name": "Therapy Session"
-      }
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title | escape }} | Lakes Therapy and Counseling Center</title>
+  <meta name="description" content="{{ description | escape }}">
+  <link rel="canonical" href="{{ client.domain }}{{ page.url }}">
+  <meta property="og:title" content="{{ title | escape }}">
+  <meta property="og:description" content="{{ description | escape }}">
+  <meta property="og:url" content="{{ client.domain }}{{ page.url }}">
+  <link rel="icon" href="/assets/favicons/favicon-32x32.png">
+  <link rel="stylesheet" href="/assets/css/lakes-rebuild.css">
+  {% block head %}{% endblock %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {"@type":"LocalBusiness","@id":"{{ client.domain }}/#practice","name":"Lakes Therapy and Counseling Center","url":"{{ client.domain }}/","telephone":"{{ client.phoneForTel }}","address":{"@type":"PostalAddress","streetAddress":"{{ client.address.lineOne }}, {{ client.address.lineTwo }}","addressLocality":"{{ client.address.city }}","addressRegion":"{{ client.address.state }}","postalCode":"{{ client.address.zip }}","addressCountry":"US"},"areaServed":{"@type":"City","name":"Murrieta"}},
+        {"@type":"Person","@id":"{{ client.domain }}/#therapist","name":"John Bacon Gilbert","jobTitle":"Licensed Marriage and Family Therapist","identifier":{"@type":"PropertyValue","propertyID":"California LMFT license","value":"{{ client.licenseNumber }}"},"url":"{{ client.domain }}/about/","image":"https://murrieta-therapy.b-cdn.net/John-Preferred-Homepage%20(1).jpg","worksFor":{"@id":"{{ client.domain }}/#practice"}},
+        {"@type":"WebSite","@id":"{{ client.domain }}/#website","name":"Lakes Therapy and Counseling Center","url":"{{ client.domain }}/","publisher":{"@id":"{{ client.domain }}/#practice"}}
+        {% if service %},{"@type":"Service","@id":"{{ client.domain }}{{ page.url }}#service","name":"{{ service }}","url":"{{ client.domain }}{{ page.url }}","provider":{"@id":"{{ client.domain }}/#practice"},"areaServed":{"@type":"City","name":"Murrieta"}}{% endif %}
+        {% if author == 'John Bacon Gilbert' and date %},{"@type":"Article","@id":"{{ client.domain }}{{ page.url }}#article","headline":{{ title | dump | safe }},"url":"{{ client.domain }}{{ page.url }}","datePublished":"{{ date | isoDate }}","author":{"@id":"{{ client.domain }}/#therapist"},"publisher":{"@id":"{{ client.domain }}/#practice"}}{% endif %}
+      ]
     }
-  }
   </script>
-   
-
-<title>
-  {% if page.url == '/'%}
-      {{ title }}
-      |
-      {{ client.name }}
-      |
-      {{ client.address.city }},
-      {{ client.address.state }}
-  {% else %}
-      {{ title }}
-      |
-      {{ client.name }}
-  {% endif %}
-</title>
-
-    </head>
-    <body>
-        <!--Screen reader skip main nav-->
-        <a class="skip" aria-label="skip to main content" href="#main">Click To Skip To Main Content</a>
-
-        {% include "components/header.html" %}
-        <main id="main">
-            {% block body %}{% endblock %}
-        </main>
-        {% include "components/footer.html" %}
-
-    </body>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="mast"><div class="wrap">
+  <a class="brand" href="/" aria-label="Lakes Therapy and Counseling Center home"><span class="mark" aria-hidden="true">L</span><span>Lakes Therapy<small>&amp; Counseling Center</small></span></a>
+  <nav aria-label="Main navigation"><a href="/services/">Services</a><a href="/about/">About</a><a href="/faq/">FAQ</a><a href="/contact/">Contact</a></nav>
+  <a class="button header-cta" href="/schedule/">Free consultation</a>
+</div></header>
+<main id="main">{% block body %}{% endblock %}</main>
+{% include "components/footer.html" %}
+</body>
 </html>

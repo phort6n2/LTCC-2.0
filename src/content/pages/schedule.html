@@ -1,110 +1,49 @@
 ---
-title: 'Schedule'
-description: ''
-preloadImg: '/assets/images/cabinets2.jpg'
-permalink: 'schedule/'
-eleventyNavigation:
-    key:
-    order:
+title: "Request a Free 15-Minute Consultation"
+description: "Contact John Bacon Gilbert about individual psychotherapy in Murrieta. Ask about fit, availability, fees, and getting started."
+permalink: "schedule/"
 ---
-
 {% extends "layouts/base.html" %}
-
-{% block head %}
-    <link rel="stylesheet" href="/assets/css/schedule.css">
-    <script src="https://plugin-api-4.nytroseo.com/api/site/31aac8af-082d-49bb-9474-11f3921770ff/nytroseo.min.js" ></script>
-
-{% endblock %}
-
 {% block body %}
-
-<!-- ============================================ -->
-<!--                    Form                      -->
-<!-- ============================================ -->
-
-<section id="cs-contact-485">
-    <div class="cs-container">
-        <div class="cs-content">
-            <h1 class="cs-title">Request Your Free <span class="cs-color">15 Minute Consultation!</span></h1>
-            <p class="cs-text">
-                We would love to connect with you and discuss how we can help. Please fill the form to request a call to schedule a free 15 minute consultation at a time that works for you.
-            </p>
-            <span class="cs-heading">Would You Rather Call or Email?</span>
-            <span class="cs-heading">Contact Us Directly:</span>
-            <a href="tel:+18779403047" class="cs-link">(877) 940-3047</a>
-            <a href="mailto:info@murrietatherapy.com" class="cs-link">info@murrietatherapy.com</a>
-        </div>
-        <!--Form-->
-        <form id="cs-form-485" name="15 Minute Consultation Form" method="post" netlify>
-            <h3 class="cs-h3">Request A Free Consultation</h3>
-            <label class="cs-label">
-                Full Name
-                <input class="cs-input" required type="text" id="name-485" name="name" placeholder="Name">
-            </label>
-            <label class="cs-label">
-                Phone
-                <input class="cs-input" required type="text" id="phone-485" name="phone" placeholder="Phone">
-            </label>
-            <label class="cs-label">
-                Email
-                <input class="cs-input" required type="text" id="email-485" name="email" placeholder="Email">
-            </label>
-            <label class="cs-label cs-label-message">
-                What type of therapy are you interested in?
-                <select name="Therapy Interested In?" id="cs-select-485">
-                    <option value="couples therapy">Couples Therapy</option>
-                    <option value="individual therapy">Individual Therapy</option>
-                    <option value="family therapy">Family Therapy</option>
-                </select>
-            </label>
-            <label class="cs-label cs-label-message">
-                What time of the day works best for the initial consultation?
-                <select name="Best Consultation Time?" id="cs-select-485">
-                    <option value="any time with planning">Any time with planning</option>
-                    <option value="morning">Mornings</option>
-                    <option value="lunch">Lunch (11am - 1pm)</option>
-                    <option value="evening">Evening (4pm - 6pm)</option>
-                    <option value="after 7pm">After 7pm</option>
-                </select>
-            </label>
-            <label class="cs-label cs-label-message">
-                For your initial consultation, do you prefer meeting on the phone or online with video (Your sessions would be in person if you prefer)?
-                <select name="Consultation Type?" id="cs-select-485">
-                    <option value="Zoom">Video/Online with Zoom</option>
-                    <option value="Phone">Phone call</option>
-                </select>
-            </label>
-            <label class="cs-label cs-label-message">
-                Do you hope to use insurance for therapy?
-                <select name="Use Insurance?" id="cs-select-485">
-                    <option value="No">No</option>
-                    <option value="Yes">Yes</option>
-                </select>
-            </label>
-            <label class="cs-label">
-                For a full service therapist, what amount are you willing to invest in weekly sessions?
-                <input class="cs-input" required type="text" id="email-485" name="Investment?" placeholder="Enter the dollar amount">
-            </label>
-            <label class="cs-label cs-label-message">
-                How do you want us to contact you?
-                <select name="How To Contact?" id="cs-select-485">
-                    <option value="Email">Email</option>
-                    <option value="Phone">Phone</option>
-                </select>
-            </label>
-            <label class="cs-label">
-                Anything You'd Like Us To Know?
-                <textarea class="cs-textarea" type="text" id="find-485" name="Any Additional Info?" placeholder="If you'd like, you can give us info info about why you're seeking therapy or what you're seeking therapy for."></textarea>
-            </label>
-            <button class="cs-button-solid cs-submit" type="submit">Submit</button>
-        </form>
-    </div>
-    <!--Background Image-->
-    <picture class="cs-background">
-        <source media="(max-width: 600px)" srcset="https://murrieta-therapy.b-cdn.net/ivy.webp">
-        <source media="(min-width: 601px)" srcset="https://murrieta-therapy.b-cdn.net/ivy.webp">
-        <img aria-hidden="true" loading="lazy" decoding="async" src="https://murrieta-therapy.b-cdn.net/ivy.webp" alt="A photo showing a happy couple who scheduled their free 15 minute consultation with Lakes Therapy and Counseling Center" width="1920" height="1200">
-    </picture>
-</section>
-
+<div class="wrap">
+  <section class="inner consultation-page">
+    <p class="kicker">Start here</p>
+    <h1>Request a complimentary consultation</h1>
+    <p class="lede">Finding the right therapist is an important decision. Use this short form to ask about fit, availability, and what getting started looks like.</p>
+    <div class="notice"><strong>Private-pay psychotherapy</strong><br>$250 per 50-minute session. Insurance is not accepted. Please do not include detailed clinical or crisis information in this form.</div>
+    <form class="consultation-form" data-consultation-form action="/api/consultation" method="post">
+      <label for="name">Name<input id="name" name="name" autocomplete="name" required></label>
+      <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+      <label for="phone">Phone<input id="phone" name="phone" type="tel" autocomplete="tel" required></label>
+      <label for="preferredContact">Preferred contact method<select id="preferredContact" name="preferredContact" required><option value="">Select one</option><option>Phone</option><option>Email</option></select></label>
+      <label for="note">What would you like to talk about? <span>(optional, brief)</span><textarea id="note" name="note" rows="4" maxlength="600" placeholder="A short, non-clinical description is enough."></textarea></label>
+      <input class="honeypot" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="consent"><input type="checkbox" required> I understand this form is for contact and scheduling only.</label>
+      <button class="button" type="submit">Request consultation</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+    <p class="form-fallback">Prefer to call? <a href="tel:{{ client.phoneForTel }}">{{ client.phoneFormatted }}</a></p>
+  </section>
+</div>
+<script>
+  const consultationForm = document.querySelector("[data-consultation-form]");
+  const consultationStatus = consultationForm?.querySelector(".form-status");
+  consultationForm?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const button = consultationForm.querySelector("button");
+    button.disabled = true;
+    consultationStatus.textContent = "Sending your request…";
+    try {
+      const response = await fetch(consultationForm.action, { method: "POST", body: JSON.stringify(Object.fromEntries(new FormData(consultationForm))), headers: { "Content-Type": "application/json" } });
+      const result = await response.json();
+      if (!response.ok || !result.ok) throw new Error(result.error || "Unable to send");
+      consultationForm.reset();
+      consultationStatus.textContent = "Thanks. Your request was sent. John will follow up soon.";
+    } catch (error) {
+      consultationStatus.textContent = "We could not send the request. Please call {{ client.phoneFormatted }}.";
+    } finally {
+      button.disabled = false;
+    }
+  });
+</script>
 {% endblock %}

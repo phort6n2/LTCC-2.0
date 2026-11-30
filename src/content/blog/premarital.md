@@ -1,4 +1,5 @@
 ---
+relatedService: /couples-therapy-murrieta/
 title: Premarital Counseling - What Is It and How Can It Benefit Couples?
 description: Explore the benefits of premarital counseling, including how it strengthens emotional connections, improves communication, and prepares couples for marriage. Learn about EFT-based therapy and how it can enhance relationship satisfaction and stability.
 author: John Bacon Gilbert
@@ -98,4 +99,4 @@ Are you seeking premarital counseling to build a strong foundation and eliminate
 
 ## Want To Talk To A Therapist?
 
-Get a free [15 minute consultation](https://murrietatherapy.com/schedule) now for couples therapy, individual therapy, or family therapy. We're here for you, and you don't have to try to navigate to wellness on your own. [Get your 15 minute consultation today!](https://murrietatherapy.com/schedule)
+Get a free [15 minute consultation](/schedule/) now for couples or individual therapy. We're here for you, and you don't have to try to navigate to wellness on your own. [Get your 15 minute consultation today!](/schedule/)

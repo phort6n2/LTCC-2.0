@@ -1,4 +1,5 @@
 ---
+relatedService: /couples-therapy-murrieta/
 title: The Power of Emotionally Focused Therapy - How Can EFT Help You Build Healthy Lasting Relationships
 description: Emotionally focused therapy for couples takes a structured and solution-oriented approach to overcoming relationship issues and developing healthier behavior patterns.
 author: John Bacon Gilbert
@@ -12,7 +13,7 @@ imageAlt: Emotionally Focused Therapy at Lakes Therapy and Counseling Center
 
 Has your relationship been stuck in the same unhealthy patterns that cause you and your spouse to drift apart and feel unseen, unheard, and abandoned? Does your relationship seem like a roommate marriage without genuine emotional connection or passion? Do you struggle with communication breakdown, lost intimacy, emotional disconnection, and loneliness in marriage?
 
-According to research, couples typically [wait six years before seeking treatment](https://pubmed.ncbi.nlm.nih.gov/33411353/#:~:text=A%20widely%20cited%20but%20poorly,have%20poor%20prospects%20for%20recovery.), which allows their problems to build up and makes healing and rekindling more difficult. Seeking the support of a trained couples counselor early on may help you get unstuck, resolve challenges more positively and productively, and reignite your connection.
+Some couples wait until difficult patterns are well established before seeking support. Seeking the support of a trained couples counselor early on may help you get unstuck, resolve challenges more positively and productively, and reignite your connection.
 
 ## Why Emotionally Focused Therapy for Couples?
 
@@ -62,8 +63,8 @@ The first step toward rekindling love and intimacy in a relationship is open com
 
 ### 8. EFT Can Help Create Secure Attachment
 
-The ultimate goal of [emotionally focused therapy](https://coupleconnectionsd.com/emotionally-focused-therapy/) for couples is to create a more secure emotional attachment between partners in which they both feel seen, heard, and supported. By strengthening your secure attachment, EFT can help you achieve a more profound and authentic connection, creating a lasting positive change in your relationship.
+The ultimate goal of [emotionally focused therapy](/couples-therapy-murrieta/) for couples is to create a more secure emotional attachment between partners in which they both feel seen, heard, and supported. By strengthening your secure attachment, EFT can help you achieve a more profound and authentic connection, creating a lasting positive change in your relationship.
 
 ## Want To Talk To A Therapist?
 
-Get a free [15 minute consultation](https://murrietatherapy.com/schedule) now for couples therapy, individual therapy, or family therapy. We're here for you, and you don't have to try to navigate to wellness on your own. [Get your 15 minute consultation today!](https://murrietatherapy.com/schedule)
+Get a free [15 minute consultation](/schedule/) now for couples or individual therapy. We're here for you, and you don't have to try to navigate to wellness on your own. [Get your 15 minute consultation today!](/schedule/)
