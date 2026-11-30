@@ -1323,3 +1323,23 @@
   #RTsbs-1447, #RTsbsr-1447, #RTsbst-1447 { margin-top: 0; padding-top: 4.5rem; }
   #RTsbs-1447 .cs-content, #RTsbsr-1447 .cs-content, #RTsbst-1447 .cs-content { padding-inline: .25rem; }
 }
+
+
+/* Final mobile header correction */
+@media only screen and (max-width: 63.9375rem) {
+  html, body { overflow-x: hidden; }
+  body { padding-top: 4.5rem !important; }
+  #cs-navigation {
+    height: 4.5rem !important;
+    min-height: 4.5rem !important;
+    padding: .5rem 1rem !important;
+    overflow: visible !important;
+  }
+  #cs-navigation .cs-container { height: 3.5rem !important; min-height: 3.5rem !important; }
+  #cs-navigation .cs-logo { width: 8.5rem !important; height: 3rem !important; max-height: 3rem !important; }
+  #cs-navigation .cs-logo img { width: 100% !important; height: 3rem !important; max-height: 3rem !important; object-fit: contain !important; }
+  #cs-navigation .cs-toggle { width: 2.75rem !important; height: 2.75rem !important; }
+  #dark-mode-toggle { top: .5rem !important; right: 4rem !important; width: 2.75rem !important; height: 2.75rem !important; }
+  body.dark-mode #cs-navigation .cs-logo { filter: grayscale(1) brightness(1000%) !important; }
+  .cs-button-solid { white-space: nowrap !important; min-height: 3rem !important; line-height: 1.1 !important; font-size: .78rem !important; padding: .65rem .75rem !important; }
+}
