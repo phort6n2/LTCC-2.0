@@ -11,6 +11,17 @@ eleventyNavigation:
 {% block head %}
 <link rel="stylesheet" href="/assets/css/local.css" />
 <link rel="stylesheet" href="/assets/css/critical.css" />
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"LocalBusiness","@id":"https://murrietatherapy.com/#business","name":"Lakes Therapy and Counseling Center","url":"https://murrietatherapy.com/","telephone":"+1-877-940-3047","address":{"@type":"PostalAddress","streetAddress":"25096 Jefferson Ave., Suite C","addressLocality":"Murrieta","addressRegion":"CA","postalCode":"92562","addressCountry":"US"},"areaServed":"Murrieta, California","founder":{"@id":"https://murrietatherapy.com/#john-bacon-gilbert"}},
+    {"@type":"Person","@id":"https://murrietatherapy.com/#john-bacon-gilbert","name":"John Bacon Gilbert","jobTitle":"Licensed Marriage and Family Therapist","identifier":"LMFT #125762","url":"https://murrietatherapy.com/about/","worksFor":{"@id":"https://murrietatherapy.com/#business"}},
+    {"@type":"WebSite","@id":"https://murrietatherapy.com/#website","url":"https://murrietatherapy.com/","name":"Lakes Therapy and Counseling Center","publisher":{"@id":"https://murrietatherapy.com/#business"}}
+  ]
+}
+</script>
+
 {% endblock %}
 {% block body %}
 <section id="hero-670">
