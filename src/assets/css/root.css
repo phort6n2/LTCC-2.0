@@ -1301,3 +1301,18 @@
 .cs-button-2:hover {
   background-color: #000;
 }
+
+
+/* Mobile layout polish */
+@media only screen and (max-width: 63.9375rem) {
+  #cs-navigation { padding: .5rem 1rem; }
+  #cs-navigation .cs-container { min-height: 3.75rem; }
+  #cs-navigation .cs-logo { width: 9.25rem; height: 3rem; max-width: none; }
+  #cs-navigation .cs-logo img { max-height: 3rem; }
+  #cs-navigation .cs-toggle { width: 2.75rem; height: 2.75rem; }
+  #dark-mode-toggle { top: .5rem; right: 4rem; width: 2.75rem; height: 2.75rem; }
+}
+@media only screen and (max-width: 30rem) {
+  #cs-navigation .cs-logo { width: 8.25rem; }
+  #cs-navigation .cs-ul { padding-left: 2rem; }
+}
