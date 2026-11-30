@@ -44,6 +44,18 @@
         <script defer src="/assets/js/nav.js"></script>
 
         {% block head %}{% endblock %}
+<style id="ltcc-mobile-layout-fixes">
+@media only screen and (max-width: 63.9375rem) {
+  html, body { overflow-x: hidden; }
+  body { padding-top: 0 !important; }
+  #cs-navigation { position: sticky !important; top: 0 !important; height: 4.5rem !important; min-height: 4.5rem !important; }
+  #cs-navigation .cs-container { height: 3.5rem !important; min-height: 3.5rem !important; }
+  #main > section, #main > .cs-content-section, #main > div { padding-left: 1rem !important; padding-right: 1rem !important; }
+  #main ul { padding-left: 1.25rem; }
+  .cs-button-solid { white-space: nowrap !important; max-width: 100%; }
+}
+</style>
+
 
         <!--For home page, use service keywords for the title, including location for SEO.
         Other pages should just include the page name.
