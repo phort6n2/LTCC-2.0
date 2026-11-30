@@ -1,10 +1,49 @@
 ---
 title: "Request a Free 15-Minute Consultation"
-description: "Call or email Lakes Therapy and Counseling Center to ask about a free introductory consultation."
+description: "Contact John Bacon Gilbert about individual psychotherapy in Murrieta. Ask about fit, availability, fees, and getting started."
 permalink: "schedule/"
-rebuild: true
 ---
 {% extends "layouts/base.html" %}
 {% block body %}
-<div class="lakes"><div class="wrap"><section class="inner"><p class="kicker">Start here</p><h1>Request a free 15-minute consultation</h1><p>Ask John about his approach, availability, and practical details. If you’d prefer a callback, email your name, callback number, and a time you’re generally available. Save personal or clinical details for a conversation with John.</p><div class="actions"><a class="button outline" href="tel:{{ client.phoneForTel }}">Call {{ client.phoneFormatted }}</a><a class="button" href="mailto:info@murrietatherapy.com?subject=Consultation%20request">Request a callback by email</a></div></section></div></div>
+<div class="wrap">
+  <section class="inner consultation-page">
+    <p class="kicker">Start here</p>
+    <h1>Request a complimentary consultation</h1>
+    <p class="lede">Finding the right therapist is an important decision. Use this short form to ask about fit, availability, and what getting started looks like.</p>
+    <div class="notice"><strong>Private-pay psychotherapy</strong><br>$250 per 50-minute session. Insurance is not accepted. Please do not include detailed clinical or crisis information in this form.</div>
+    <form class="consultation-form" data-consultation-form action="/api/consultation" method="post">
+      <label for="name">Name<input id="name" name="name" autocomplete="name" required></label>
+      <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+      <label for="phone">Phone<input id="phone" name="phone" type="tel" autocomplete="tel" required></label>
+      <label for="preferredContact">Preferred contact method<select id="preferredContact" name="preferredContact" required><option value="">Select one</option><option>Phone</option><option>Email</option></select></label>
+      <label for="note">What would you like to talk about? <span>(optional, brief)</span><textarea id="note" name="note" rows="4" maxlength="600" placeholder="A short, non-clinical description is enough."></textarea></label>
+      <input class="honeypot" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="consent"><input type="checkbox" required> I understand this form is for contact and scheduling only.</label>
+      <button class="button" type="submit">Request consultation</button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+    </form>
+    <p class="form-fallback">Prefer to call? <a href="tel:{{ client.phoneForTel }}">{{ client.phoneFormatted }}</a></p>
+  </section>
+</div>
+<script>
+  const consultationForm = document.querySelector("[data-consultation-form]");
+  const consultationStatus = consultationForm?.querySelector(".form-status");
+  consultationForm?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const button = consultationForm.querySelector("button");
+    button.disabled = true;
+    consultationStatus.textContent = "Sending your request…";
+    try {
+      const response = await fetch(consultationForm.action, { method: "POST", body: JSON.stringify(Object.fromEntries(new FormData(consultationForm))), headers: { "Content-Type": "application/json" } });
+      const result = await response.json();
+      if (!response.ok || !result.ok) throw new Error(result.error || "Unable to send");
+      consultationForm.reset();
+      consultationStatus.textContent = "Thanks. Your request was sent. John will follow up soon.";
+    } catch (error) {
+      consultationStatus.textContent = "We could not send the request. Please call {{ client.phoneFormatted }}.";
+    } finally {
+      button.disabled = false;
+    }
+  });
+</script>
 {% endblock %}
