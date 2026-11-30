@@ -7,17 +7,47 @@ eleventyNavigation:
   order: 200
 ---
 {% extends "layouts/base.html" %}
-{% block head %}<link rel="stylesheet" href="/assets/css/services.css">{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="/assets/css/services.css">
+<style>
+  .ltcc-services-intro{background:#f4f7f5;padding:clamp(3.5rem,8vw,6rem) 1rem}
+  .ltcc-services-intro .cs-container,.ltcc-services-grid .cs-container{max-width:76rem;margin:0 auto}
+  .ltcc-services-intro .cs-content{max-width:44rem}
+  .ltcc-services-grid{padding:clamp(3rem,7vw,5rem) 1rem;background:#fff}
+  .ltcc-service-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin:2rem 0 0;padding:0;list-style:none}
+  .ltcc-service-card{display:flex;flex-direction:column;gap:.75rem;padding:1.5rem;border:1px solid #dbe5e0;border-radius:1rem;background:#fff;box-shadow:0 8px 24px rgba(15,52,45,.06)}
+  .ltcc-service-card h2{margin:0;color:#153f38;font-size:1.35rem;line-height:1.2}
+  .ltcc-service-card p{margin:0;color:#455852;line-height:1.65}
+  .ltcc-service-card--secondary{background:#f7f4ee;border-color:#e5dac8}
+  .ltcc-service-card a{margin-top:auto;color:#176b5d;font-weight:700}
+  @media(max-width:48rem){.ltcc-service-cards{grid-template-columns:1fr}.ltcc-service-card{padding:1.25rem}}
+</style>
+{% endblock %}
 {% block body %}
-<section id="RTsbs-1447"><div class="cs-container"><div class="cs-content"><span class="cs-topper">How I Can Help</span><h1 class="cs-title">Individual therapy in Murrieta</h1><p class="cs-text">Life's experiences can influence how we think, feel, and perceive ourselves. Individual therapy provides a confidential and supportive environment to explore these patterns and work toward meaningful emotional and personal change.</p><p class="cs-text"><strong>Private pay. Insurance not accepted.</strong></p><a href="/schedule/" class="cs-button-solid">Request a Consultation</a></div></div></section>
-<section id="services-1119"><div class="cs-container"><ul class="cs-card-group">
-<li class="cs-item"><div class="cs-flex"><h2 class="cs-h2">Self-Worth and Confidence</h2><p class="cs-item-text">Explore the experiences that have influenced your understanding of your own value while developing greater confidence and self-acceptance.</p></div></li>
-<li class="cs-item"><div class="cs-flex"><h2 class="cs-h2">Anxiety and Overthinking</h2><p class="cs-item-text">Understand the patterns that contribute to excessive worry, fear, and uncertainty while working toward greater clarity and peace.</p></div></li>
-<li class="cs-item"><div class="cs-flex"><h2 class="cs-h2">Depression and Emotional Well-Being</h2><p class="cs-item-text">Explore emotional patterns that may contribute to sadness, hopelessness, disconnection, or a lack of fulfillment.</p></div></li>
-<li class="cs-item"><div class="cs-flex"><h2 class="cs-h2">Identity and Personal Growth</h2><p class="cs-item-text">Explore who you are beyond your circumstances, responsibilities, past experiences, and the expectations of others.</p></div></li>
-<li class="cs-item"><div class="cs-flex"><h2 class="cs-h2">Grief and Loss</h2><p class="cs-item-text">Process loss and navigate the emotional changes that accompany it while finding meaning, connection, and hope.</p></div></li>
-<li class="cs-item"><div class="cs-flex"><h2 class="cs-h2">Life Transitions and Purpose</h2><p class="cs-item-text">Navigate significant changes with greater clarity, confidence, and direction.</p></div></li>
-<li class="cs-item"><div class="cs-flex"><h2 class="cs-h2">Perfectionism and People-Pleasing</h2><p class="cs-item-text">Explore excessive expectations, difficulty establishing boundaries, and the need for approval.</p></div></li>
-<li class="cs-item"><div class="cs-flex"><h2 class="cs-h2"><a href="/couples-therapy-murrieta/">Marriage and Relationship Counseling</a></h2><p class="cs-item-text">Couples therapy remains available for partners seeking healthier communication and emotional connection.</p></div></li>
-</ul></div></section>
+<section class="ltcc-services-intro">
+  <div class="cs-container">
+    <div class="cs-content">
+      <span class="cs-topper">How I Can Help</span>
+      <h1 class="cs-title">Individual therapy in Murrieta</h1>
+      <p class="cs-text">Life’s experiences can influence how we think, feel, and perceive ourselves. Individual therapy offers a confidential, supportive place to explore those patterns and work toward meaningful emotional and personal change.</p>
+      <a href="/schedule/" class="cs-button-solid">Request a Consultation</a>
+    </div>
+  </div>
+</section>
+<section class="ltcc-services-grid" aria-labelledby="service-list-title">
+  <div class="cs-container">
+    <span class="cs-topper">Areas of support</span>
+    <h2 id="service-list-title" class="cs-title">Find a place to begin</h2>
+    <ul class="ltcc-service-cards">
+      <li class="ltcc-service-card"><h2>Self-Worth and Confidence</h2><p>Explore experiences that have influenced your sense of value while developing greater confidence and self-acceptance.</p><a href="/self-esteem-therapy-murrieta/">Explore self-worth therapy</a></li>
+      <li class="ltcc-service-card"><h2>Anxiety and Overthinking</h2><p>Understand patterns that contribute to excessive worry, fear, and uncertainty while working toward greater clarity and peace.</p><a href="/anxiety-therapy-murrieta/">Explore anxiety therapy</a></li>
+      <li class="ltcc-service-card"><h2>Depression and Emotional Well-Being</h2><p>Explore emotional patterns that may contribute to sadness, hopelessness, disconnection, or a lack of fulfillment.</p><a href="/individual-therapy-murrieta/">Learn about individual therapy</a></li>
+      <li class="ltcc-service-card"><h2>Identity and Personal Growth</h2><p>Explore who you are beyond circumstances, responsibilities, past experiences, and the expectations of others.</p><a href="/individual-therapy-murrieta/">Explore individual therapy</a></li>
+      <li class="ltcc-service-card"><h2>Grief and Loss</h2><p>Process loss and navigate the emotional changes that accompany it while finding meaning, connection, and hope.</p><a href="/individual-therapy-murrieta/">Learn about individual therapy</a></li>
+      <li class="ltcc-service-card"><h2>Life Transitions and Purpose</h2><p>Navigate significant changes with greater clarity, confidence, and direction.</p><a href="/individual-therapy-murrieta/">Explore life transitions support</a></li>
+      <li class="ltcc-service-card"><h2>Perfectionism and People-Pleasing</h2><p>Explore excessive expectations, difficulty establishing boundaries, and the need for approval.</p><a href="/individual-therapy-murrieta/">Learn about individual therapy</a></li>
+      <li class="ltcc-service-card ltcc-service-card--secondary"><h2>Marriage and Relationship Counseling</h2><p>Couples therapy remains available for partners seeking healthier communication and emotional connection.</p><a href="/couples-therapy-murrieta/">Explore couples therapy</a></li>
+    </ul>
+  </div>
+</section>
 {% endblock %}
